@@ -2,6 +2,16 @@
   {
     "team": "Espoirs",
     "competition": "Nationale 2 — Poule 4",
+    "date": "2026-12-05T16:30",
+    "opponent": "Stade Métropolitain",
+    "homeAway": "away",
+    "venue": "Complexe Sportif Boiron, Villeurbane",
+    "status": "upcoming",
+    "id": "m-1796122258493"
+  },
+  {
+    "team": "Espoirs",
+    "competition": "Nationale 2 — Poule 4",
     "date": "2026-11-29T13:30",
     "opponent": "US Salles",
     "homeAway": "home",
