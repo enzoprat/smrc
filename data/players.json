@@ -1,6 +1,78 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "LOPEZ Pierre",
+    "position": "Centre",
+    "age": "",
+    "image": "/partners/lopez-2-2-1796199010246.jpg",
+    "id": "j-1796198943730"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "LOPES Enzo",
+    "position": "Demi de mêlée ",
+    "age": "",
+    "image": "/partners/lopes-1-2-1796198941315.jpg",
+    "id": "j-1796198840300"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "LOBJOIT Nathan",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/lobjoit-n-1-2-1796198835030.jpg",
+    "id": "j-1796198738889"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "LENOTRE Lucas",
+    "position": "Pilier",
+    "age": "",
+    "image": "/partners/lenotre-2-1796198734317.jpg",
+    "id": "j-1796198662216"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "KONE Tiede",
+    "position": "Pilier",
+    "age": "",
+    "image": "/partners/kone-1-2-1796198639313.jpg",
+    "id": "j-1796198544760"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "JOURDAN Antoine",
+    "position": "Deuxième ligne",
+    "age": "",
+    "image": "/partners/jourdan-2-2-1796198539678.jpg",
+    "id": "j-1796198474139"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "HAASER Aurélien",
+    "position": "Deuxième ligne",
+    "age": "",
+    "image": "/partners/haaser-1-2-1796198468415.jpg",
+    "id": "j-1796198349830"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "FOLIAKI Maka",
+    "position": "Centre",
+    "age": "",
+    "image": "/partners/foliaki-1-2-1796198344598.jpg",
+    "id": "j-1796198278171"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "FAOAGALI William",
+    "position": "Pilier",
+    "age": "",
+    "image": "/partners/faoagali-2-1796198270537.jpg",
+    "id": "j-1796198152473"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "FAGES Mathias",
     "position": "Ailier",
     "age": "",
