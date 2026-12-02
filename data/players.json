@@ -1,6 +1,22 @@
 [
   {
     "team": "espoirs",
+    "name": "FALL Bouna",
+    "position": "Deuxième ligne",
+    "age": "",
+    "image": "/partners/fall-5-2-1796205835327.jpg",
+    "id": "j-1796205772777"
+  },
+  {
+    "team": "espoirs",
+    "name": "ETCHEBEST Oscar",
+    "position": "Ailier",
+    "age": "",
+    "image": "/partners/etchebest-4-2-1796205766889.jpg",
+    "id": "j-1796205059025"
+  },
+  {
+    "team": "espoirs",
     "name": "DAO VAN LA BARGET Mahé",
     "position": "Troisième ligne",
     "age": "",
