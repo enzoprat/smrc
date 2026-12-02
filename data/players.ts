@@ -15,6 +15,40 @@ export type Player = {
 
 export const players: Player[] = data as Player[];
 
+/**
+ * Ordre d'affichage des joueurs par poste (du pilier à l'arrière).
+ * On repère chaque poste par un mot-clé distinctif, insensible aux
+ * accents, à la casse et au singulier/pluriel ("Troisième ligne",
+ * "Troisièmes lignes"… tombent tous sur "troisieme").
+ */
+const POSITION_ORDER = [
+  "pilier", // Pilier
+  "talonneur", // Talonneur
+  "seconde", // Seconde(s) ligne(s)
+  "troisieme", // Troisième(s) ligne(s)
+  "melee", // Demi de mêlée
+  "ouverture", // Demi d'ouverture
+  "centre", // Centre
+  "ailier", // Ailier
+  "arriere", // Arrière
+];
+
+function normalizePosition(value: string): string {
+  return value
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, ""); // retire les accents
+}
+
+function positionRank(position: string): number {
+  const n = normalizePosition(position ?? "");
+  const i = POSITION_ORDER.findIndex((key) => n.includes(key));
+  // Poste inconnu ou non renseigné : placé en fin de liste.
+  return i === -1 ? POSITION_ORDER.length : i;
+}
+
 export function playersByTeam(slug: string): Player[] {
-  return players.filter((p) => p.team === slug);
+  return players
+    .filter((p) => p.team === slug)
+    .sort((a, b) => positionRank(a.position) - positionRank(b.position));
 }
