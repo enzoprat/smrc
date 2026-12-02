@@ -1,6 +1,30 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "FAGES Mathias",
+    "position": "Ailier",
+    "age": "",
+    "image": "/partners/fages-5-2-1796198074710.jpg",
+    "id": "j-1796197988554"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "DEVILLE Kilian",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/deville-1-2-1796197975700.jpg",
+    "id": "j-1796197853131"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "DASSE Corentin",
+    "position": "Ailier",
+    "age": "",
+    "image": "/partners/dasse-4-2-1796197848847.jpg",
+    "id": "j-1796197728307"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "CADAUGADE Pierre",
     "position": "Centre",
     "age": "",
