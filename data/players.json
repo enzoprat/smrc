@@ -1,6 +1,54 @@
 [
   {
     "team": "espoirs",
+    "name": "COURIOL Imanol",
+    "position": "Deuxième ligne",
+    "age": "",
+    "image": "/partners/couriol-2-1796204456190.jpg",
+    "id": "j-1796203997616"
+  },
+  {
+    "team": "espoirs",
+    "name": "COSNEFROY Léo",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/cosnefroy-1-2-1796203994779.jpg",
+    "id": "j-1796203923571"
+  },
+  {
+    "team": "espoirs",
+    "name": "COLOMER Titouan",
+    "position": "Centre",
+    "age": "",
+    "image": "/partners/colomer-2-1796203920035.jpg",
+    "id": "j-1796203864265"
+  },
+  {
+    "team": "espoirs",
+    "name": "COIRATON Dorian",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/coiraton-2-1796203855533.jpg",
+    "id": "j-1796203771283"
+  },
+  {
+    "team": "espoirs",
+    "name": "CHAUSSE Lucas",
+    "position": "Centre",
+    "age": "",
+    "image": "/partners/chausse-2-1796203758544.jpg",
+    "id": "j-1796203624360"
+  },
+  {
+    "team": "espoirs",
+    "name": "BUZONIE Thao",
+    "position": "Demi d'ouverture",
+    "age": "",
+    "image": "/partners/buzonie-2-1796203611042.jpg",
+    "id": "j-1796203542247"
+  },
+  {
+    "team": "espoirs",
     "name": "BOUZIGE Nello",
     "position": "Pilier",
     "age": "",
