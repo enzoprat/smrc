@@ -1,6 +1,22 @@
 [
   {
     "team": "espoirs",
+    "name": "BOUZIGE Nello",
+    "position": "Pilier",
+    "age": "",
+    "image": "/partners/bouzige-2-1796203534978.jpg",
+    "id": "j-1796203445289"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "BOTTGEN Romain",
+    "position": "Demi de mêlée",
+    "age": "",
+    "image": "/partners/bottgen-2-2-1796203441184.jpg",
+    "id": "j-1796203377035"
+  },
+  {
+    "team": "espoirs",
     "name": "ARZE Mylan",
     "position": "Demi d'ouverture",
     "age": "",
