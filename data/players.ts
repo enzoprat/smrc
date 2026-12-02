@@ -21,16 +21,16 @@ export const players: Player[] = data as Player[];
  * accents, à la casse et au singulier/pluriel ("Troisième ligne",
  * "Troisièmes lignes"… tombent tous sur "troisieme").
  */
-const POSITION_ORDER = [
-  "pilier", // Pilier
-  "talonneur", // Talonneur
-  "seconde", // Seconde(s) ligne(s)
-  "troisieme", // Troisième(s) ligne(s)
-  "melee", // Demi de mêlée
-  "ouverture", // Demi d'ouverture
-  "centre", // Centre
-  "ailier", // Ailier
-  "arriere", // Arrière
+const POSITION_ORDER: string[][] = [
+  ["pilier"], // Pilier
+  ["talonneur"], // Talonneur
+  ["seconde", "deuxieme"], // Seconde ligne / Deuxième ligne
+  ["troisieme"], // Troisième ligne
+  ["melee"], // Demi de mêlée
+  ["ouverture"], // Demi d'ouverture
+  ["centre"], // Centre
+  ["ailier"], // Ailier
+  ["arriere"], // Arrière
 ];
 
 function normalizePosition(value: string): string {
@@ -42,7 +42,7 @@ function normalizePosition(value: string): string {
 
 function positionRank(position: string): number {
   const n = normalizePosition(position ?? "");
-  const i = POSITION_ORDER.findIndex((key) => n.includes(key));
+  const i = POSITION_ORDER.findIndex((keys) => keys.some((key) => n.includes(key)));
   // Poste inconnu ou non renseigné : placé en fin de liste.
   return i === -1 ? POSITION_ORDER.length : i;
 }
