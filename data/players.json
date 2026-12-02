@@ -1,34 +1,26 @@
 [
   {
-    "team": "equipe-premiere",
-    "name": "WRIGHT William",
-    "position": "Centre",
+    "team": "espoirs",
+    "name": "ARGOUD Yoan",
+    "position": "Arrière",
     "age": "",
-    "image": "/partners/wright-1-2-1796202688472.jpg",
-    "id": "j-1796202615732"
+    "image": "/partners/argoud-2-1796203255912.jpg",
+    "id": "j-1796203050850"
   },
   {
-    "team": "equipe-premiere",
-    "name": "VUNIBAKA Marika",
-    "position": "Troisième ligne",
-    "age": "",
-    "image": "/partners/vunibaka-1-2-1796202610475.jpg",
-    "id": "j-1796202532709"
-  },
-  {
-    "team": "equipe-premiere",
-    "name": "VERGNAUD Titouan",
+    "team": "espoirs",
+    "name": "ALNOT Edgar",
     "position": "Ailier",
     "age": "",
-    "image": "/partners/vergnaud-7-2-1796202488816.jpg",
-    "id": "j-1796202388573"
+    "image": "/partners/alnot-2-1796202944479.jpg",
+    "id": "j-1796202901475"
   },
   {
     "team": "equipe-premiere",
     "name": "VAN DER NEST Reuben",
     "position": "Talonneur ",
     "age": "",
-    "image": "/partners/van-der-nest-4-2-1796202722676.jpg",
+    "image": "",
     "id": "j-1796200747231"
   },
   {
