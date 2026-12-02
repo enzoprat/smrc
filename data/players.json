@@ -1,6 +1,70 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "RAIDRE Peni",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/raidre-2-1796200150519.jpg",
+    "id": "j-1796200085275"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "PENC'HOAT Corentin",
+    "position": "Arrière",
+    "age": "",
+    "image": "/partners/penc-hoat-6-2-1796200082004.jpg",
+    "id": "j-1796200018135"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "NAULUNISAU Ratu",
+    "position": "Deuxième ligne",
+    "age": "",
+    "image": "/partners/naulunisau-5-2-1796200013776.jpg",
+    "id": "j-1796199926943"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "MORELLE Loan",
+    "position": "Pilier",
+    "age": "",
+    "image": "/partners/morelle-1-2-1796199920238.jpg",
+    "id": "j-1796199859515"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "MESURE Samuel",
+    "position": "Demi de mêlée",
+    "age": "",
+    "image": "/partners/mesure-8-2-1796199854185.jpg",
+    "id": "j-1796199730624"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "MASURE Julien",
+    "position": "Talonneur",
+    "age": "",
+    "image": "/partners/masure-2-2-1796199727868.jpg",
+    "id": "j-1796199711188"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "MASLET Arthis",
+    "position": "Talonneur",
+    "age": "",
+    "image": "/partners/maslet-1-2-1796199632043.jpg",
+    "id": "j-1796199218344"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "MARINELLI Jules",
+    "position": "Arrière",
+    "age": "",
+    "image": "/partners/marinelli-2-2-1796199195987.jpg",
+    "id": "j-1796199015420"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "LOPEZ Pierre",
     "position": "Centre",
     "age": "",
