@@ -1,6 +1,14 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "CADAUGADE Pierre",
+    "position": "Centre",
+    "age": "",
+    "image": "/partners/cadaugade-2-1796197676968.jpg",
+    "id": "j-1796197546751"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "CARVALHO Mathis",
     "position": "Pilier",
     "age": "",
