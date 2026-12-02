@@ -1,6 +1,14 @@
 [
   {
     "team": "espoirs",
+    "name": "NESLON Moussa",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/nelson-2-1796207118390.jpg",
+    "id": "j-1796207102518"
+  },
+  {
+    "team": "espoirs",
     "name": "MANUKAWERA Enrique",
     "position": "Pilier",
     "age": "",
@@ -353,7 +361,7 @@
   },
   {
     "team": "equipe-premiere",
-    "name": "FOLIAKI Maka",
+    "name": "FOLIAKI Makalea",
     "position": "Centre",
     "age": "",
     "image": "/partners/foliaki-1-2-1796198344598.jpg",
