@@ -1,6 +1,22 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "TESSARIOL Mattéo",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/tessariol-1-2-1796200636849.jpg",
+    "id": "j-1796200554773"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "SOULEYREAU Fabien",
+    "position": "Demi d'ouverture",
+    "age": "",
+    "image": "/partners/souleyreau-2-2-1796200552893.jpg",
+    "id": "j-1796200488116"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "SINGER Guillaume",
     "position": "Deuxième ligne",
     "age": "",
