@@ -1,6 +1,30 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "SINGER Guillaume",
+    "position": "Deuxième ligne",
+    "age": "",
+    "image": "/partners/singer-1-2-1796200445991.jpg",
+    "id": "j-1796200379323"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "SIMCHUK Volodymyr",
+    "position": "Pilier",
+    "age": "",
+    "image": "/partners/simchuk-2-2-1796200376601.jpg",
+    "id": "j-1796200233710"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "RIFFAUD Sylvain",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/riffaud-2-1796200230713.jpg",
+    "id": "j-1796200155498"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "RAIDRE Peni",
     "position": "Troisième ligne",
     "age": "",
