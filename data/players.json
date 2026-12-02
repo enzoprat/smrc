@@ -1,5 +1,21 @@
 [
   {
+    "team": "equipe-premiere",
+    "name": "VUNIBAKA Marika",
+    "position": "Troisième ligne",
+    "age": "",
+    "image": "/partners/vunibaka-1-2-1796206014558.jpg",
+    "id": "j-1796205995940"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "VERGNAUD Titouan",
+    "position": "Ailier",
+    "age": "",
+    "image": "/partners/vergnaud-7-2-1796205991357.jpg",
+    "id": "j-1796205965352"
+  },
+  {
     "team": "espoirs",
     "name": "FALL Bouna",
     "position": "Deuxième ligne",
@@ -116,7 +132,7 @@
     "name": "VAN DER NEST Reuben",
     "position": "Talonneur ",
     "age": "",
-    "image": "",
+    "image": "/partners/van-der-nest-4-2-1796205901510.jpg",
     "id": "j-1796200747231"
   },
   {
