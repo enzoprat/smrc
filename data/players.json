@@ -1,6 +1,14 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "WRIGHT William",
+    "position": "Centre",
+    "age": "",
+    "image": "/partners/wright-1-2-1796206028697.jpg",
+    "id": "j-1796206021344"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "VUNIBAKA Marika",
     "position": "Troisième ligne",
     "age": "",
