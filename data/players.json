@@ -1,6 +1,22 @@
 [
   {
     "team": "equipe-premiere",
+    "name": "VAN DER NEST Reuben",
+    "position": "Talonneur ",
+    "age": "",
+    "image": "",
+    "id": "j-1796200747231"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "TUFELE Eutesio",
+    "position": "Centre",
+    "age": "",
+    "image": "/partners/tufele-1-2-1796200724095.jpg",
+    "id": "j-1796200641008"
+  },
+  {
+    "team": "equipe-premiere",
     "name": "TESSARIOL Mattéo",
     "position": "Troisième ligne",
     "age": "",
