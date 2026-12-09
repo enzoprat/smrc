@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "team": "espoirs",
+    "name": "LARQUEMIN Alexis",
+    "role": "Entraîneur 3/4",
+    "image": "/partners/larquemin-2-1796807606110.jpg",
+    "id": "s-1796807542481"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "CAZAMAYOU Bertrand",
+    "role": "Manageur ",
+    "image": "",
+    "id": "s-1796807451920"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "OSPITAL Mathieu",
+    "role": "Entraîneur de la touche",
+    "image": "/partners/ospital-2-1796807440359.jpg",
+    "id": "s-1796807375576"
+  },
+  {
+    "team": "equipe-premiere",
+    "name": "BROOKS Brian",
+    "role": "Entraîneur de la mêlée ",
+    "image": "/partners/brooks-2-1796807370611.jpg",
+    "id": "s-1796806276098"
+  }
+]
