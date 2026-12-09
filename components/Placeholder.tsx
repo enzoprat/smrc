@@ -14,6 +14,11 @@ type PlaceholderProps = {
   /** ratio sous forme de classe aspect-* tailwind, ex "aspect-video" */
   ratio?: string;
   priority?: boolean;
+  /**
+   * Point d'ancrage du recadrage object-cover. "top" pour les portraits de
+   * personnes (staff, joueurs) afin de ne pas couper le haut du visage.
+   */
+  objectPosition?: "center" | "top";
 };
 
 export function Placeholder({
@@ -23,6 +28,7 @@ export function Placeholder({
   className = "",
   ratio = "aspect-video",
   priority = false,
+  objectPosition = "center",
 }: PlaceholderProps) {
   if (src) {
     return (
@@ -32,7 +38,7 @@ export function Placeholder({
           alt={alt}
           fill
           sizes="(max-width: 768px) 100vw, 50vw"
-          className="object-cover"
+          className={objectPosition === "top" ? "object-cover object-top" : "object-cover"}
           priority={priority}
         />
       </div>

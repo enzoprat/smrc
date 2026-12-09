@@ -101,7 +101,7 @@ export default function TeamPage({ params }: { params: { slug: string } }) {
             <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
               {staff.map((s) => (
                 <div key={s.id} className="overflow-hidden rounded-lg bg-white/[0.03] ring-1 ring-white/10">
-                  <Placeholder src={s.image} alt={s.name} label="Staff" ratio="aspect-square" />
+                  <Placeholder src={s.image} alt={s.name} label="Staff" ratio="aspect-square" objectPosition="top" />
                   <div className="p-4">
                     <p className="font-display text-base font-bold uppercase text-white">{s.name}</p>
                     <p className="text-sm text-gold">{s.role}</p>
@@ -121,7 +121,7 @@ export default function TeamPage({ params }: { params: { slug: string } }) {
             <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
               {players.map((p) => (
                 <div key={p.id} className="overflow-hidden rounded-lg bg-white shadow-sm ring-1 ring-black/5">
-                  <Placeholder src={p.image} alt={p.name} label={p.position} ratio="aspect-[3/4]" />
+                  <Placeholder src={p.image} alt={p.name} label={p.position} ratio="aspect-[3/4]" objectPosition="top" />
                   <div className="p-4">
                     <p className="font-display text-base font-bold uppercase text-ink-900">{p.name}</p>
                     <p className="text-sm text-ink-500">
